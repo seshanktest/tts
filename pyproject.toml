@@ -74,7 +74,7 @@ dev = [
 
 # CUDA version extras - flash-attn installed separately via prebuild wheels
 cu124 = []  # CUDA 12.4 with PyTorch 2.6
-cu128 = []  # CUDA 12.8 with PyTorch 2.7
+cu128 = []  # CUDA 12.8 with PyTorch 2.8+
 
 [tool.uv.sources]
 # CUDA version selection using extras
@@ -106,7 +106,7 @@ explicit = true
 # CUDA indexes for Linux - simplified to support only cu124 and cu128
 # Default: cu128 (PyTorch 2.7), Available: cu124 (PyTorch 2.6), cu128 (PyTorch 2.7)
 
-# CUDA 12.8 index for Linux (default) - PyTorch 2.7
+# CUDA 12.8 index for Linux (default) - PyTorch 2.8+
 [[tool.uv.index]]
 name = "pytorch-cuda-128"
 url = "https://download.pytorch.org/whl/cu128"
