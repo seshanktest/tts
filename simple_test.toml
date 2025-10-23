@@ -1,0 +1,6 @@
+
+[project]
+name = "test"
+dependencies = ["torch"]
+requires-python = ">=3.10"
+
